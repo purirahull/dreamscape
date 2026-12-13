@@ -1,0 +1,1 @@
+Dreamscape is a generative ambient music player that runs in your browser. Choose from 8 dreamy worlds like Nebula Drift, Cyber Rain and Deep Ocean, then mix pads, melodies, arpeggios, sub bass and textures. Every sound is synthesized live and never repeats. Try it: https://purirahull.github.io/dreamscape/
